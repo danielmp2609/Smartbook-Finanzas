@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Financiero · SmartBook Mobile</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/cdilogoblack.png" alt="Logo Centro de Idiomas" class="nav-brand-img">
+            </div>
+            <nav class="nav-menu">
+                <a href="#justificacion">¿Por qué la App?</a>
+                <a href="#etapas">Variables del Proyecto</a>
+                <a href="#simulador">Simulador Activo</a>
+            </nav>
+            <div class="nav-credits">
+                <span>Daniel E. Monterroza P. · Carlos A. Calderón M.</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container fade-in-section">
+            <img src="assets/images/cdilogowhite.png" alt="Logo Oficial CDI" class="hero-brand-image">
+            <h1>Estudio Financiero de SmartBook Mobile</h1>
+            <p>Análisis de flujos de caja, viabilidad y rentabilidad para la versión móvil nativa del sistema del Centro de Idiomas.</p>
+            <div class="hero-buttons">
+                <a href="#simulador" class="btn-primary">Ver Simulador de Caja</a>
+                <a href="#justificacion" class="btn-secondary">Leer Justificación</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="justificacion" class="content-section info-bg fade-in-section">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>¿Por qué desarrollar la versión móvil?</h2>
+                <p>Análisis de las necesidades operativas reales del equipo administrativo en el Centro de Idiomas.</p>
+            </div>
+            <div class="justificacion-grid">
+                <div class="justificacion-card">
+                    <div class="card-header-inline">
+                        <span class="material-icons-round">report_problem</span>
+                        <h3>El problema con el sistema actual</h3>
+                    </div>
+                    <p>Actualmente, el Centro de Idiomas maneja todo desde la plataforma web. Al depender de computadores de escritorio, el personal no tiene movilidad. Esto retrasa el conteo de libros en los estantes, hace que el registro de estudiantes sea lento y genera embotellamientos a la hora de asentar los préstamos o revisar quién tiene libros en mora.</p>
+                </div>
+                <div class="justificacion-card">
+                    <div class="card-header-inline">
+                        <span class="material-icons-round">phone_android</span>
+                        <h3>La solución con la aplicación nativa</h3>
+                    </div>
+                    <p>La aplicación móvil para Android desarrollada en <strong>Kotlin</strong> soluciona esto permitiendo que el personal trabaje directamente desde los pasillos o bodegas. Al conectarse a la API REST existente, replica las funciones del sistema en una interfaz rápida basada en los módulos que construimos en el código:</p>
+                    <ul class="modulos-lista">
+                        <li><strong>Módulo de Libros:</strong> Control total del catálogo e ingresos de inventario por lotes directamente desde las estanterías.</li>
+                        <li><strong>Módulo de Clientes:</strong> Registro y consulta de estudiantes o profesores con inicios de sesión seguros mediante tokens JWT.</li>
+                        <li><strong>Módulo de Ventas:</strong> Procesamiento inmediato de salidas de libros y alertas con botones de acción rápida.</li>
+                        <li><strong>Dashboard:</strong> Vista rápida en la pantalla principal con los indicadores clave y las métricas del día.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="etapas" class="content-section fade-in-section">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Variables Financieras del Software</h2>
+                <p>Explicación sencilla de cómo se estructuran las inversiones, gastos e ingresos para este desarrollo móvil.</p>
+            </div>
+
+            <div class="tabs-control">
+                <button class="tab-btn active" data-tab="inversion">Inversión Inicial</button>
+                <button class="tab-btn" data-tab="costos">Costos de Operación</button>
+                <button class="tab-btn" data-tab="ingresos">Proyección de Ingresos</button>
+                <button class="tab-btn" data-tab="indicadores">Indicadores de Rentabilidad</button>
+            </div>
+
+            <div class="tabs-display">
+                <div id="tab-content-box" class="tab-panel">
+                    <h3>Inversión de Capital (Año 0)</h3>
+                    <p>Reúne todo el dinero que se necesita para diseñar, programar y lanzar la aplicación móvil. Aquí entran las horas de trabajo dedicadas al diseño visual de las pantallas, la programación del código nativo en Kotlin, las pruebas de rendimiento en diferentes emuladores, la configuración de la seguridad para proteger los datos y el pago de la licencia para poder publicar la aplicación en la tienda de Google Play Store.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="simulador-section info-bg fade-in-section">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Panel Analítico de Factibilidad</h2>
+                <p>Haz clic sobre cualquiera de las tarjetas para abrir el desglose de los cálculos y las fórmulas económicas aplicadas.</p>
+            </div>
+
+            <div class="kpi-grid">
+                <div class="kpi-card interactive-kpi" id="trigger-inversion">
+                    <span class="kpi-title">Inversión Inicial (Año 0) <span class="material-icons-round info-icon-small">open_in_new</span></span>
+                    <span class="kpi-value" id="kpi-inversion">$0</span>
+                </div>
+                <div class="kpi-card interactive-kpi" id="trigger-costos">
+                    <span class="kpi-title">Costos Cloud (Año 1) <span class="material-icons-round info-icon-small">open_in_new</span></span>
+                    <span class="kpi-value" id="kpi-costos">$0</span>
+                </div>
+                <div class="kpi-card card-green interactive-kpi" id="trigger-vpn">
+                    <span class="kpi-title">Valor Presente Neto (VPN) <span class="material-icons-round info-icon-small">open_in_new</span></span>
+                    <span class="kpi-value" id="kpi-vpn">$0</span>
+                </div>
+                <div class="kpi-card card-purple interactive-kpi" id="trigger-tir">
+                    <span class="kpi-title">Rentabilidad Neta (TIR) <span class="material-icons-round info-icon-small">open_in_new</span></span>
+                    <span class="kpi-value" id="kpi-tir">0%</span>
+                </div>
+            </div>
+
+            <div class="workspace-grid">
+                
+                <div class="workspace-card">
+                    <h3>Matriz del Flujo de Caja Descontado</h3>
+                    <div class="table-container no-scroll">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Periodo</th>
+                                    <th>Ingresos Proyectados</th>
+                                    <th>Costos Soporte Cloud</th>
+                                    <th>Flujo Neto de Caja</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-flows-body">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="workspace-card">
+                    <h3>Diagrama de Flujo de Caja (Vectores)</h3>
+                    <p class="diagram-explicacion">Representación gráfica de las salidas y entradas de dinero a lo largo del tiempo.</p>
+                    <div class="chart-wrapper">
+                        <div class="axis-line"></div>
+                        <div id="chart-bars-container" class="bars-wrapper">
+                            </div>
+                    </div>
+
+                    <div class="veredicto-panel">
+                        <div class="veredicto-title">
+                            <span class="material-icons-round" id="veredicto-icon">info</span>
+                            <h4 id="veredicto-text">Calculando viabilidad...</h4>
+                        </div>
+                        <p id="veredicto-desc"></p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="workspace-card full-width-card" style="margin-top: 25px;">
+                <h3>Análisis de Riesgo e Incertidumbre Tecnológica</h3>
+                <p class="diagram-explicacion" style="margin-bottom: 15px;">Qué pasaría con las finanzas del proyecto si se presentan problemas imprevistos con el software.</p>
+                <div class="table-container no-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Variable del Proyecto</th>
+                                <th>Riesgo Técnico Asociado</th>
+                                <th>Impacto Financiero en el Centro de Idiomas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Baja adopción de la app</strong></td>
+                                <td>Menos estudiantes y profesores usan la herramienta de la planeada.</td>
+                                <td>Los ingresos por anualidades caen, reduciendo el dinero disponible y haciendo que se tarde más tiempo en recuperar lo invertido.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Consumo excesivo de servidores</strong></td>
+                                <td>Demasiadas peticiones simultáneas a la base de datos de libros.</td>
+                                <td>Los costos de la infraestructura en la nube se elevan por encima del presupuesto, bajando la ganancia neta.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Retrasos al tirar código</strong></td>
+                                <td>Imprevistos técnicos en la programación Kotlin que alargan los tiempos.</td>
+                                <td>Se deben pagar más horas de desarrollo, incrementando el gasto inicial planteado para el Año 0.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Problemas de seguridad</strong></td>
+                                <td>Vulnerabilidades o fallas críticas en el control del login o los tokens.</td>
+                                <td>Obliga a realizar gastos de emergencia no planeados para lanzar parches de seguridad, afectando el VPN.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="modal-inversion">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Desglose de la Inversión Inicial</h2>
+                <span class="material-icons-round modal-close-btn" data-close="modal-inversion">close</span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro-text">Para arrancar el proyecto móvil se requiere un presupuesto inicial de <strong>$120.000.000 COP</strong> en el Año 0. Este dinero se distribuye en las siguientes áreas técnicas de desarrollo:</p>
+                <div class="table-container no-scroll">
+                    <table class="modal-data-table">
+                        <thead>
+                            <tr>
+                                <th>Concepto de Desarrollo</th>
+                                <th>En qué se gasta el dinero</th>
+                                <th style="text-align: right; white-space: nowrap;">Costo (COP)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Diseño de Interfaz Móvil</strong></td>
+                                <td>Creación del estilo visual, layouts adaptables y wireframes para que las pantallas de Libros, Clientes y Ventas se vean fluidas.</td>
+                                <td class="price-col">$15.000.000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Desarrollo en Kotlin</strong></td>
+                                <td>Programación del código nativo para Android, consumo de la API REST e integración de la lógica de negocio del Centro de Idiomas.</td>
+                                <td class="price-col">$65.000.000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Seguridad (JWT)</strong></td>
+                                <td>Configuración del inicio de sesión seguro, almacenamiento local encriptado y validación de tokens para proteger el acceso administrativo.</td>
+                                <td class="price-col">$15.000.000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pruebas y QA</strong></td>
+                                <td>Pruebas detalladas en emuladores y celulares físicos de diferentes marcas para asegurar que la app no falle ni se cierre sola.</td>
+                                <td class="price-col">$20.000.000</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lanzamiento en Tiendas</strong></td>
+                                <td>Pago de la cuenta de desarrollador y procesos de publicación oficiales en Google Play Store.</td>
+                                <td class="price-col">$5.000.000</td>
+                            </tr>
+                            <tr style="background-color: var(--bg-info); font-weight: 700;">
+                                <td colspan="2" style="border-top: 2px solid var(--border-color);">PRESUPUESTO TOTAL INVERTIDO</td>
+                                <td style="text-align: right; border-top: 2px solid var(--border-color); color: var(--primary-red); font-family: monospace;">$120.000.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-costos">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Costos de Sostenimiento y Operación</h2>
+                <span class="material-icons-round modal-close-btn" data-close="modal-costos">close</span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro-text">Los costos operativos son los gastos fijos que se deben pagar año tras año para que la aplicación siga funcionando correctamente en la nube. Estos valores aumentan de forma escalonada a medida que más usuarios usan la app:</p>
+                <ul class="modal-data-list">
+                    <li><strong>Año 1 — $25.000.000 COP:</strong> Pago de servidores cloud para alojar la base de datos, tráfico de red por peticiones a la API y soporte técnico base.</li>
+                    <li><strong>Año 2 — $30.000.000 COP:</strong> Actualizaciones para mantener la app compatible con las nuevas versiones de Android y optimizaciones generales del sistema.</li>
+                    <li><strong>Año 3 — $35.000.000 COP:</strong> Monitoreo de seguridad de los servidores, parches preventivos contra ataques y mantenimiento del código fuente.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-vpn">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Cálculo del Valor Presente Neto (VPN)</h2>
+                <span class="material-icons-round modal-close-btn" data-close="modal-vpn">close</span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro-text">El VPN se encarga de traer al día de hoy (Año 0) las ganancias netas que la aplicación va a generar en el futuro, aplicando una <strong>Tasa de Oportunidad (T.O.) del 10% anual</strong>.</p>
+                <div class="formula-box">
+                    <code>VPN = -$120.000.000 + [$25.000.000 / (1+0.10)¹] + [$70.000.000 / (1+0.10)²] + [$140.000.000 / (1+0.10)³]</code>
+                </div>
+                <p class="modal-intro-text" style="margin-top: 15px;">Al resolver esta suma descontada, nos da un valor total positivo de:</p>
+                <div class="result-highlight-box green-highlight">
+                    <span id="modal-txt-vpn">$85.649.887 COP</span>
+                </div>
+                <p class="modal-intro-text" style="margin-top: 15px;"><strong>Análisis del Resultado:</strong> Como el <strong>VPN es mayor a cero</strong>, significa que el proyecto no solo recupera los $120.000.000 de la inversión inicial, sino que además le genera un beneficio económico extra a la institución. Por lo tanto, <strong>la alternativa es completamente viable y recomendada</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-tir">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Cálculo de la Tasa Interna de Retorno (TIR)</h2>
+                <span class="material-icons-round modal-close-btn" data-close="modal-tir">close</span>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro-text">La TIR nos muestra el porcentaje real de rentabilidad anual que produce el dinero que invertimos en este desarrollo de software. Es el punto exacto donde el VPN se vuelve cero.</p>
+                <p class="modal-intro-text">Calculando de forma matemática sobre los flujos netos de la matriz, la rentabilidad final del proyecto es de:</p>
+                <div class="result-highlight-box purple-highlight">
+                    <span id="modal-txt-tir">34.70% Anual</span>
+                </div>
+                <p class="modal-intro-text" style="margin-top: 15px;"><strong>Regla de Decisión Económica:</strong> Para saber si el proyecto sirve, comparamos la rentabilidad del software contra la tasa mínima que exige la institución:</p>
+                <div class="formula-box" style="text-align: center; font-weight: 600;">
+                    <span>TIR (34.70%) > Tasa de Oportunidad Requerida (10.00%)</span>
+                </div>
+                <p class="modal-intro-text" style="margin-top: 15px;">Al ver que <strong>la rentabilidad de la aplicación supera por mucho el 10% mínimo esperado</strong>, se demuestra científicamente que construir SmartBook Mobile es un excelente negocio y una alternativa muy conveniente.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Ecosistema SmartBook · Centro de Idiomas de la Corporación Universitaria del Caribe (CECAR).</p>
+            <p class="footer-signature">Desarrollado por Daniel E. Monterroza P. & Carlos A. Calderón M.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
